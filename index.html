@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ayana Hussain -- Research</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div>
+          <a class="mark" href="index.html">Ayana<span>.</span>Hussain</a>
+          <ul class="toc">
+            <li><a href="index.html#about" class="active">About</a></li>
+            <li><a href="index.html#news">News</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
+            <li><a href="index.html#publications">Publications</a></li>
+            <li><a href="index.html#preprints">Preprints</a></li>
+            <li><a href="index.html#posters">Posters</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="personal.html">Personal</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div><button id="theme-toggle" type="button">Dark mode</button></div>
+      </aside>
+      <main>
+        <section id="about">
+          <span class="kicker">Undergraduate Researcher</span>
+          <h1>Ayana Hussain</h1>
+          <p class="soft">
+            <strong>B.Sc. Computer Science</strong>, Simon Fraser University ·
+            2022 – 2027 (Expected).
+          </p>
+          <div class="row">
+            <a class="button" href="Ayana_Hussain_CV_2026_Website.pdf" download
+              >Download CV ↓</a
+            ><a href="mailto:ayana_hussain@sfu.ca">ayana_hussain@sfu.ca</a
+            ><a href="https://github.com/ayanahye">GitHub</a
+            ><a href="https://www.linkedin.com/in/ayana-hussain/">LinkedIn</a
+            ><a
+              href="https://scholar.google.com/citations?user=qw1HEJ8AAAAJ&hl=en"
+              >Google Scholar</a
+            >
+          </div>
+          <p>
+            I am interested in privacy-preserving machine learning and AI
+            safety, with a focus on how AI systems collect, process, and expose
+            personal information. My research explores how individuals can
+            influence algorithms and choose when and how to share their data,
+            spanning both self-protective techniques and centralized
+            privacy-preserving methods. My recent work focuses on auditing the
+            handling of multi-subject data, interdependent privacy, privacy
+            leakage in multi-agent systems, and jailbreak robustness, alongside
+            applied work in bioinformatics and health technology.
+          </p>
+          <p>
+            I have been lucky to work with teams at the Max Planck Institute for
+            Security and Privacy, Mila - Quebec AI Institute, the University of
+            Chicago, BC Cancer, and RBC Borealis.
+          </p>
+          <div class="chips">
+            <span>Max Planck Institute</span
+            ><span>Mila - Quebec AI Institute</span
+            ><span>University of Chicago</span><span>RBC Borealis</span
+            ><span>BC Cancer - Genome Sciences Centre</span
+            ><span>Open WebUI</span><span>Edee Care</span
+            ><span>Fraser Health Authority</span><span>pipikwan pêhtâkwan</span
+            ><span>Simon Fraser University</span>
+          </div>
+        </section>
+        <section id="news">
+          <h2>News</h2>
+          <div class="count"></div>
+          <div class="split">
+            <div class="date">Dec 2026</div>
+            <p>
+              Started a research assistant position with
+              <strong>Dr. Nicholas Vincent</strong> at SFU, doing follow-up work
+              on prior research projects.
+            </p>
+          </div>
+          <div class="split">
+            <div class="date">Oct 2026</div>
+            <p>
+              Our paper <strong>"AI still has a vocabulary problem"</strong> was
+              published in <em>AI and Ethics</em>.
+              <a href="blog-language-of-ai.html">Read the blog post</a>.
+            </p>
+          </div>
+          <div class="split">
+            <div class="date">Aug 2026</div>
+            <p>
+              Joined the
+              <strong>Max Planck Institute for Security and Privacy</strong> as
+              a research intern, supervised by
+              <strong>Dr. Tamalika Mukherjee</strong>.
+            </p>
+          </div>
+          <div class="split">
+            <div class="date">Jul 2026</div>
+            <p>
+              Our paper
+              <strong
+                >"Loose Lips: Understanding Privacy Leakage in Agentic
+                Dialogue"</strong
+              >
+              was accepted for an oral presentation at
+              <strong>HAIPS 2026</strong>, co-located with COLM 2026.
+            </p>
+          </div>
+          <div class="split">
+            <div class="date">Jul 2026</div>
+            <p>
+              <strong>IDP-Bench</strong> was accepted as a poster at the
+              <strong
+                >Privacy Enhancing Technologies Symposium (PETS) 2026</strong
+              >.
+            </p>
+          </div>
+        </section>
+        <section id="experience">
+          <h2>Experience</h2>
+          <div class="count"><span id="entry-count"></span> positions</div>
+          <p class="soft">
+            Full details for every role are in my CV -- this is the short
+            version, grouped by focus area.
+          </p>
+          <div class="filters">
+            <button data-filter="all">All</button
+            ><button data-filter="ai-safety">AI Safety</button
+            ><button data-filter="privacy">Privacy</button
+            ><button data-filter="bioinformatics">Bioinformatics</button
+            ><button data-filter="nlp">NLP</button
+            ><button data-filter="healthtech">Health Tech</button
+            ><button data-filter="cv">Computer Vision</button>
+          </div>
+          <div id="entry-list">
+            <article class="split" data-tags="privacy">
+              <div class="mono soft">
+                <strong>Max Planck Institute for Security and Privacy</strong
+                ><br />Bochum, Germany<br />Aug – Nov 2026
+              </div>
+              <div>
+                <h3>Research Intern</h3>
+                <div class="soft">Supervisor: Dr. Tamalika Mukherjee</div>
+                <p>
+                  Worked to understand formal deletion guarantees versus secure
+                  deletion mechanisms, across secure deletion and machine
+                  unlearning: obliviousness, history independence, pan-privacy
+                  and adaptive unlearning.
+                </p>
+                <div class="chips">
+                  <span>Secure Deletion</span><span>Machine Unlearning</span>
+                </div>
+              </div>
+            </article>
+            <article class="split" data-tags="ai-safety privacy">
+              <div class="mono soft">
+                <strong>Mila – Quebec AI Institute</strong><br />Quebec,
+                Canada<br />Jan 2026 – Present
+              </div>
+              <div>
+                <h3>Collaborating Researcher</h3>
+                <div class="soft">Supervisor: Dr. Ulrich Aïvodji</div>
+                <p>
+                  Developed IDP-Bench, the first benchmark for
+                  interdependent-privacy reasoning in LLMs, and evaluated eight
+                  open-weight models against it.
+                </p>
+                <div class="chips">
+                  <span>Privacy</span><span>LLM Evaluation</span>
+                </div>
+                <a href="#preprints">Related preprint ↓</a>
+              </div>
+            </article>
+            <article class="split" data-tags="bioinformatics">
+              <div class="mono soft">
+                <strong>BC Cancer – Genome Sciences Centre</strong
+                ><br />Vancouver, BC<br />Jan 2026 – Present
+              </div>
+              <div>
+                <h3>Precision Informatics Developer</h3>
+                <p>
+                  Improved clinical genomics pipelines and QC reporting, and
+                  restructured a genomic dashboard onto a secure, MCP-based
+                  architecture.
+                </p>
+                <div class="chips">
+                  <span>Genomics</span><span>MCP Architecture</span>
+                </div>
+                <a href="https://github.com/easygsea/precision_toolkit"
+                  >Our clinical tools project has been open-sourced! ↗</a
+                >
+              </div>
+            </article>
+            <article class="split" data-tags="ai-safety privacy">
+              <div class="mono soft">
+                <strong>University of Chicago</strong><br />Chicago, USA<br />Jul
+                – Oct 2025
+              </div>
+              <div>
+                <h3>Research Assistant</h3>
+                <div class="soft">Supervisor: Dr. Tian Li</div>
+                <p>
+                  Studied privacy-leakage risk in multi-agent LLM systems,
+                  comparing centralized and independent agent architectures.
+                </p>
+                <div class="chips">
+                  <span>Multi-Agent Systems</span><span>Privacy</span>
+                </div>
+              </div>
+            </article>
+            <article class="split" data-tags="healthtech ai-safety">
+              <div class="mono soft">
+                <strong>Simon Fraser University</strong><br />Burnaby, BC<br />May
+                – Sep 2025
+              </div>
+              <div>
+                <h3>Research Assistant (NSERC USRA)</h3>
+                <div class="soft">Supervisor: Dr. Lawrence Kim</div>
+                <p>
+                  Built and piloted an LLM-based email simulation tool with BC
+                  Cancer providers to improve clinical correspondence
+                  efficiency.
+                </p>
+                <div class="chips">
+                  <span>LLMs</span><span>Health Tech</span>
+                </div>
+              </div>
+            </article>
+            <article class="split" data-tags="ai-safety">
+              <div class="mono soft">
+                <strong>Open WebUI</strong><br />Remote<br />Jun – Jul 2025
+              </div>
+              <div>
+                <h3>Developer</h3>
+                <p>
+                  Built the evaluation interface for this open-source AI
+                  platform, including feedback-visualization modals.
+                </p>
+                <div class="chips">
+                  <span>Open Source</span><span>Full-Stack</span>
+                </div>
+                <a href="https://github.com/open-webui/open-webui"
+                  >Project code ↗</a
+                >
+              </div>
+            </article>
+            <article class="split" data-tags="ai-safety healthtech">
+              <div class="mono soft">
+                <strong>RBC Borealis</strong><br />Remote<br />Mar – May 2025
+              </div>
+              <div>
+                <h3>Undergraduate ML Researcher</h3>
+                <p>
+                  Built an end-to-end RAG prototype and evaluated generation
+                  quality, with efficiency gains from model quantization.
+                </p>
+                <div class="chips"><span>RAG</span><span>LLMs</span></div>
+                <a href="https://github.com/ayanahye/Campus-Connect-AI"
+                  >Project code ↗</a
+                >
+              </div>
+            </article>
+            <article class="split" data-tags="healthtech">
+              <div class="mono soft">
+                <strong>Fraser Health Authority</strong><br />Surrey, BC<br />Jan
+                – May 2025
+              </div>
+              <div>
+                <h3>Jr. Software Developer Co-op</h3>
+                <p>
+                  Resolved 30+ bugs for the electronic medical record system,
+                  performed white box and black box testing for integrating
+                  clinical systems, built scripts to clean and analyze clinical
+                  form usage data, and added an image tracking component to the
+                  systems wound assessment.
+                </p>
+                <div class="chips">
+                  <span>SQL</span><span>Health Tech</span>
+                </div>
+              </div>
+            </article>
+            <article class="split" data-tags="ai-safety">
+              <div class="mono soft">
+                <strong>Simon Fraser University</strong><br />Burnaby, BC<br />Apr
+                2024 – Mar 2025
+              </div>
+              <div>
+                <h3>Research Assistant</h3>
+                <div class="soft">Supervisor: Dr. Nicholas Vincent</div>
+                <p>
+                  First-authored a paper on LLM jailbreaking, evaluating attacks
+                  across three public models and building an automated
+                  attacker-model framework.
+                </p>
+                <div class="chips">
+                  <span>AI Safety</span><span>LLM Security</span>
+                </div>
+                <a href="#publications">Published paper ↓</a>
+              </div>
+            </article>
+            <article class="split" data-tags="cv">
+              <div class="mono soft">
+                <strong>Simon Fraser University</strong><br />Burnaby, BC<br />Sep
+                – Dec 2024
+              </div>
+              <div>
+                <h3>Research Assistant</h3>
+                <div class="soft">Supervisor: Dr. Ouldooz Baghban Karimi</div>
+                <p>
+                  Researched a low-latency AR surgical training system using
+                  edge computing and OpenCV for real-time instrument tracking.
+                </p>
+                <div class="chips">
+                  <span>Augmented Reality</span><span>OpenCV</span>
+                </div>
+                <a href="#posters">Poster ↓</a>
+              </div>
+            </article>
+            <article class="split" data-tags="nlp healthtech">
+              <div class="mono soft">
+                <strong>pipikwan pêhtâkwan</strong><br />Surrey, BC<br />Oct
+                2024 – Mar 2025
+              </div>
+              <div>
+                <h3>Software Developer</h3>
+                <p>
+                  Evaluated databases for a hate speech detection extension and
+                  trained ML classifiers on comment data.
+                </p>
+                <div class="chips"><span>NLP</span><span>Databases</span></div>
+              </div>
+            </article>
+            <article class="split" data-tags="healthtech">
+              <div class="mono soft">
+                <strong>Edee Care</strong><br />Vancouver, BC<br />May – Oct
+                2024
+              </div>
+              <div>
+                <h3>Backend Developer</h3>
+                <p>
+                  Built backend features and API integrations for a chronic
+                  condition management app, with a focus on secure data
+                  handling.
+                </p>
+                <div class="chips">
+                  <span>Backend</span><span>Health Tech</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="publications">
+          <h2>Publications</h2>
+          <div class="count">5 papers</div>
+          <div class="card">
+            <span class="kicker">Journal article</span>
+            <h3>
+              AI still has a vocabulary problem: toward terminological
+              accountability in artificial intelligence
+            </h3>
+            <div class="soft">
+              <strong>Ayana Hussain</strong>, Weina Jin, Nicholas Vincent.
+              <em>AI and Ethics</em> 6(6), 596, 2026.
+            </div>
+            <a href="https://doi.org/10.1007/s43681-026-01447-y"
+              >Read the paper ↗</a
+            >
+
+            <div class="media-coverage">
+              <h4>Media coverage &amp; mentions</h4>
+              <ul>
+                <li>
+                  <a
+                    href="https://www.cbc.ca/listen/live-radio/1-91-the-early-edition/clip/16251296-sfu-study-calls-overhaul-industry-led-ai-buzzwords-glosslight"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    CBC News — SFU study calls for overhaul of industry-led AI
+                    buzzwords that 'glosslight' the public ↗
+                  </a>
+                  <span class="media-type">Radio interview / coverage</span>
+                </li>
+                <li>
+                  <a
+                    href="https://www.fastcompany.com/91649101/are-ai-companies-glosslighting-you-with-misleading-jargon-this-report-says-yes"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Fast Company — Are AI companies ‘glosslighting’ you with
+                    misleading jargon? This report says yes ↗
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://techxplore.com/news/2026-11-glosslighting-overhaul-industry-ai-buzzwords.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    TechXplore — ‘Glosslighting’ the public: Study calls for
+                    overhaul of industry-led AI buzzwords ↗
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.miragenews.com/sfu-study-urges-overhaul-of-industry-led-ai-1782928/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Mirage News — SFU Study Urges Overhaul of Industry-Led AI
+                    Buzzwords ↗
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.eurekalert.org/news-releases/1153258"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    EurekAlert! — ‘Glosslighting’ the public: SFU study calls
+                    for overhaul of industry-led AI buzzwords ↗
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="https://www.sfu.ca/sfunews/media/media-releases/2026/11/_-glosslighting--the-public--sfu-study-calls-for-overhaul-of-ind.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Simon Fraser University — ‘Glosslighting’ the public: SFU
+                    study calls for overhaul of industry-led AI buzzwords ↗
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="card">
+            <span class="kicker">Peer-reviewed conference paper</span>
+            <h3>
+              An Audit and Analysis of LLM-Assisted Health Misinformation
+              Jailbreaks Against LLMs
+            </h3>
+            <div class="soft">
+              <strong>Ayana Hussain</strong>, Patrick Zhao, Nicholas Vincent.
+              <em
+                >Proceedings of the AAAI/ACM Conference on AI, Ethics, and
+                Society</em
+              >, 2025.
+            </div>
+            <a href="https://ojs.aaai.org/index.php/AIES/article/view/36630"
+              >Read the paper ↗</a
+            >
+          </div>
+          <div class="card">
+            <span class="kicker">Workshop paper · Oral</span>
+            <h3>
+              Loose Lips: Understanding Privacy Leakage in Agentic Dialogue
+            </h3>
+            <div class="soft">
+              Soumya Sharma, <strong>Ayana Hussain</strong>, Héber Hwang
+              Arcolezi, Ulrich Aïvodji, Spandana Gella, Adriana Romero-Soriano,
+              Golnoosh Farnadi. <em>HAIPS 2026</em>, co-located with COLM 2026.
+            </div>
+            <a href="https://arxiv.org/abs/2610.14071">Read the paper ↗</a>
+          </div>
+          <div class="card">
+            <span class="kicker">Workshop paper</span>
+            <h3>
+              Empowering Users Together: Connecting Algorithmic Collective
+              Action and Explainable AI
+            </h3>
+            <div class="soft">
+              <strong>Ayana Hussain</strong>, Cole Thacker, Patrick Zhao, Aditya
+              Karan, Nicholas Vincent.
+              <em>NeurIPS Workshop on Algorithmic Collective Action</em>, 2025.
+            </div>
+            <a href="https://openreview.net/forum?id=V2TsEzYRJK"
+              >Read the paper ↗</a
+            >
+          </div>
+          <div class="card">
+            <span class="kicker">Workshop paper</span>
+            <h3>Challenges in Using LLM Agents to Validate Agent Governance</h3>
+            <div class="soft">
+              <strong>Ayana Hussain</strong>, Ulrich Aïvodji, Héber H. Arcolezi.
+              <em>PoliSim@CHI Workshop</em>, 2026.
+            </div>
+            <a href="https://openreview.net/forum?id=7LCo2dDfql"
+              >Read the paper ↗</a
+            >
+          </div>
+        </section>
+        <section id="preprints">
+          <h2>Preprints</h2>
+          <div class="count">4 papers</div>
+          <div class="card">
+            <span class="kicker">arXiv preprint</span>
+            <h3>
+              ChatGPT as a Surveillance Assistant? An Exploratory Case Study of
+              AI-Assisted Surveillance Risks
+            </h3>
+            <div class="soft">
+              <strong>Ayana Hussain</strong>, Nicholas Vincent. 2026.
+            </div>
+            <a href="https://arxiv.org/abs/2610.40890">Read the paper ↗</a>
+          </div>
+          <div class="card">
+            <span class="kicker">arXiv preprint</span>
+            <h3>
+              IDP-Bench: Benchmarking ability of LLMs to protect personal
+              information in interdependent privacy contexts
+            </h3>
+            <div class="soft">
+              <strong>Ayana Hussain</strong>, Soumya Sharma, Golnoosh Farnadi,
+              Nicholas Vincent, Héber Hwang Arcolezi, Ulrich Aïvodji. 2026.
+            </div>
+            <a href="https://arxiv.org/abs/2606.09908">Read the paper ↗</a>
+          </div>
+          <div class="card">
+            <span class="kicker">arXiv preprint</span>
+            <h3>
+              Optimizer Dynamics at the Edge of Stability with Differential
+              Privacy
+            </h3>
+            <div class="soft">
+              <strong>Ayana Hussain</strong>, R. Fang. 2025.
+            </div>
+            <a href="https://arxiv.org/abs/2512.19019">Read the paper ↗</a>
+          </div>
+          <div class="card">
+            <span class="kicker">arXiv preprint</span>
+            <h3>
+              Open WebUI: An Open, Extensible, and Usable Interface for AI
+              Interaction
+            </h3>
+            <div class="soft">
+              Jaeryang Baek, <strong>Ayana Hussain</strong>, Danny Liu, Nicholas
+              Vincent, Lawrence H. Kim. 2025.
+            </div>
+            <a href="https://arxiv.org/abs/2510.02546">Read the paper ↗</a>
+          </div>
+        </section>
+        <section id="posters">
+          <h2>Posters &amp; Presentations</h2>
+          <div class="count">3 posters</div>
+          <div class="card">
+            <h3>
+              IDP-Bench: Benchmarking ability of LLMs to protect personal
+              information in interdependent privacy contexts
+            </h3>
+            <div class="soft">
+              Poster presentation -- Privacy Enhancing Technologies Symposium
+              (PETS), 2026.
+            </div>
+            <a href="https://petsymposium.org/2026/accepted-posters.php"
+              >Accepted posters ↗</a
+            >
+          </div>
+          <div class="card">
+            <h3>
+              Open WebUI: An Open, Extensible, and Usable Interface for AI
+              Interaction
+            </h3>
+            <div class="soft">
+              Poster presentation -- CS Research Day, Simon Fraser University,
+              BC, 2025.
+            </div>
+            <a href="#preprints">Related preprint ↓</a>
+          </div>
+          <div class="card">
+            <h3>
+              Predictive Edge-Assisted Low-Cost Augmented Reality (AR) Tool for
+              Learning Minimally Invasive Suturing
+            </h3>
+            <div class="soft">
+              Poster presentation -- CAN-CWiC West, BC, 2024.
+            </div>
+          </div>
+        </section>
+
+        <footer id="contact">
+          Ayana Hussain ·
+          <a href="mailto:ayana_hussain@sfu.ca">ayana_hussain@sfu.ca</a> ·
+          <a href="https://github.com/ayanahye">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/ayana-hussain/">LinkedIn</a> ·
+          <a href="https://scholar.google.com/citations?user=qw1HEJ8AAAAJ&hl=en"
+            >Scholar</a
+          >
+        </footer>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
